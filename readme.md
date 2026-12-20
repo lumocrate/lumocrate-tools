@@ -1,9 +1,9 @@
 # LumoCrate — 100% Offline Creator & Indie Game Dev Tools
 
 [](https://lumocrate.gumroad.com/)
-[[https://img.shields.io/badge/Gumroad-LumoCrate-EA580C?style=for-the-badge&logo=gumroad&logoColor=white]](https://lumocrate.gumroad.com/)
-[[https://img.shields.io/badge/itch.io-LumoCrate-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white]](https://lumocrate.itch.io/)
-[[https://img.shields.io/badge/LAUNCH20-20%25%20OFF-0F172A?style=for-the-badge]](https://lumocrate.gumroad.com/l/all-access-bundle/LAUNCH20)
+<a href="https://lumocrate.gumroad.com/"><img src="https://img.shields.io/badge/Gumroad-LumoCrate-EA580C?style=for-the-badge&logo=gumroad&logoColor=white" alt="Gumroad Store"></a>
+<a href="https://lumocrate.itch.io/"><img src="https://img.shields.io/badge/itch.io-LumoCrate-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io Store"></a>
+<a href="https://lumocrate.gumroad.com/l/all-access-bundle/LAUNCH20"><img src="https://img.shields.io/badge/LAUNCH20-20%25%20OFF-0F172A?style=for-the-badge" alt="Launch Promo"></a>
 
 LumoCrate builds focused, one-time-purchase desktop tools and Blender extensions for indie game developers, 3D artists, and solo content creators. Every tool runs completely offline on Windows, macOS, and Linux, includes clean source files, and ships with a concise 2-page Quick Start PDF.
 
